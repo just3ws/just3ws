@@ -2,16 +2,25 @@
 
 **Staff Software Engineer** focused on making complex production systems easier to change, operate, and understand. I work across legacy modernization, observability, distributed systems, and human-led AI-assisted tooling.
 
+![Mike Hall (just3ws) Panoramic View Labs and Open-Source Ecosystem](diagrams/svg/ecosystem.svg)
+
 ## Focus
 
 - **Modernization:** Find safe seams in legacy systems, instrument current behavior, and make change safer through migrations, contracts, and reversible steps.
-- **Observability:** Use OpenTelemetry, tracing, service-level objectives, and system maps to connect technical behavior to business outcomes.
+- **Observability:** Use OpenTelemetry, Jaeger v2 tracing, service-level objectives, and build-time system maps to connect technical behavior to business outcomes.
 - **Panoramic View:** Map workflows from entry to outcome, correlate checkpoints, and compare runs so delays, retries, and exit paths are visible.
 - **Bounded AI:** Use local or controlled AI tools for search, transcription, and analysis. Keep provenance, automated checks, and human judgment in the loop.
 
+## Open-source platform & tooling
+
+- **[zdots](https://github.com/just3ws/zdots):** Observable Zsh control plane with bare-metal OpenTelemetry + Jaeger v2, local `llama.cpp` inference, a PostgreSQL/pgvector knowledge layer, and build-time D2 architecture diagrams.
+- **[adots](https://github.com/just3ws/adots):** Home-directory dotfiles and XDG curator layer managed as a bare Git repository (`tmux`, `ghostty`, `git`, `mise`).
+- **[vdots](https://github.com/just3ws/vdots):** Native-first Neovim configuration built on Lua, `vim.pack`, built-in LSP, and dynamic Kanagawa Wave/Lotus macOS appearance switching.
+- **[ztranscribe](https://github.com/just3ws/ztranscribe):** Apple Silicon audio/video transcription and speaker diarization CLI powered by `whisper.cpp`, `ffmpeg-full`, `yt-dlp`, and `pyannote.audio`.
+
 ## Featured project
 
-[Phalanx Duel](https://play.phalanxduel.com/) is a tactical game and architecture laboratory for deterministic simulation, replayable action logs, server-authoritative state, and controlled AI-assisted engineering.
+[Phalanx Duel](https://play.phalanxduel.com/) is a tactical game and architecture laboratory for deterministic simulation, replayable action logs, server-authoritative state, Z3 formal proofs, living C4 architecture diagrams, and a 33-episode video curriculum.
 
 - [Play Phalanx Duel](https://play.phalanxduel.com/)
 - [Phalanx Duel site & rules](https://phalanxduel.com/)

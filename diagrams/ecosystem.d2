@@ -1,0 +1,77 @@
+direction: right
+
+title: "Mike Hall (just3ws) · Panoramic View Labs & Open-Source Ecosystem" {
+  near: top-center
+  shape: text
+  style.font-size: 20
+  style.bold: true
+}
+
+method: "The Technique" {
+  style.fill: "#f7efe1"
+  style.stroke: "#b45309"
+  style.border-radius: 8
+  pv: "Panoramic View\n4D System Cartography\nCheckpoints, Journeys & Proofs" {
+    style.fill: "#fffdf8"
+    style.stroke: "#b45309"
+    tooltip: "Workflow cartography connecting code, runtime traces, topology, and formal proofs"
+  }
+}
+
+platform: "Core Local Platform (Panoramic View Labs)" {
+  style.fill: "#e6f4f1"
+  style.stroke: "#0f766e"
+  style.border-radius: 8
+  zdots: "zdots (Root Control Plane)\n• Native OTel -> Jaeger v2\n• Local AI (llama.cpp) + Knowledge Layer\n• Build-Time D2 Diagrams & Service CLI" {
+    style.fill: "#fffdf8"
+    style.stroke: "#0f766e"
+    style.bold: true
+    link: "https://github.com/just3ws/zdots"
+    tooltip: "Observable Zsh control plane and local platform orchestrator"
+  }
+  adots: "adots (Bare-Repo Dotfiles)\nXDG Curator, tmux, Ghostty & Git" {
+    style.fill: "#fffdf8"
+    style.stroke: "#0f766e"
+    link: "https://github.com/just3ws/adots"
+    tooltip: "Home-directory configuration layer synced with zdots and vdots"
+  }
+  vdots: "vdots (Native-First Neovim)\nLua, vim.pack, LSP & Kanagawa Wave/Lotus" {
+    style.fill: "#fffdf8"
+    style.stroke: "#0f766e"
+    link: "https://github.com/just3ws/vdots"
+    tooltip: "Modular Neovim IDE configuration"
+  }
+  zdots -> adots: "Profiles"
+  zdots -> vdots: "Seams"
+}
+
+public_work: "Public Proof Terrains & Tooling" {
+  style.fill: "#f8fafc"
+  style.stroke: "#2775a6"
+  style.border-radius: 8
+  phalanx: "Phalanx Duel\nDeterministic Engine, Z3 Proofs,\nLiving C4 & 33-Episode Curriculum" {
+    style.fill: "#ffffff"
+    style.stroke: "#2775a6"
+    style.bold: true
+    link: "https://github.com/phalanxduel/phalanxduel"
+    tooltip: "Tactical card-combat game and architecture laboratory"
+  }
+  ztranscribe: "ztranscribe\nApple Silicon whisper.cpp + pyannote.audio\nJSON Schema Health & Diarization CLI" {
+    style.fill: "#ffffff"
+    style.stroke: "#2775a6"
+    link: "https://github.com/just3ws/ztranscribe"
+    tooltip: "Standalone local speech-to-text and speaker diarization CLI"
+  }
+  archive: "just3ws.com & UGtastic Archive\nOral History Interviews, Transcripts,\nCase Studies & Datalake" {
+    style.fill: "#ffffff"
+    style.stroke: "#2775a6"
+    link: "https://www.just3ws.com/"
+    tooltip: "Public portfolio, career timeline, and UGtastic/SCMC oral-history archive"
+  }
+}
+
+method.pv -> platform.zdots: "Instrumented On"
+platform.zdots -> public_work.phalanx: "Docs-as-Code + OTel"
+platform.zdots -> public_work.ztranscribe: "whisper-ctl / ai-query"
+platform.zdots -> public_work.archive: "Archive & Publishing"
+public_work.ztranscribe -> public_work.archive: "Transcripts"
