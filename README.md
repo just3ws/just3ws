@@ -16,7 +16,8 @@
 - **[zdots](https://github.com/just3ws/zdots):** Observable Zsh control plane with bare-metal OpenTelemetry + Jaeger v2, local `llama.cpp` inference, a PostgreSQL/pgvector knowledge layer, and build-time D2 architecture diagrams.
 - **[adots](https://github.com/just3ws/adots):** Home-directory dotfiles and XDG curator layer managed as a bare Git repository (`tmux`, `ghostty`, `git`, `mise`).
 - **[vdots](https://github.com/just3ws/vdots):** Native-first Neovim configuration built on Lua, `vim.pack`, built-in LSP, and dynamic Kanagawa Wave/Lotus macOS appearance switching.
-- **[ztranscribe](https://github.com/just3ws/ztranscribe):** Apple Silicon audio/video transcription and speaker diarization CLI powered by `whisper.cpp`, `ffmpeg-full`, `yt-dlp`, and `pyannote.audio`.
+- **[ztranscribe](https://github.com/just3ws/ztranscribe):** Apple Silicon audio/video transcription and speaker diarization CLI powered by `whisper.cpp`, `ffmpeg-full`, `yt-dlp`, and `pyannote.audio` (`AGPL-3.0`).
+- **[media-pipeline](https://github.com/just3ws/media-pipeline):** Local-first Rails 8 media intake, review cockpit, and YouTube publisher (`AGPL-3.0`) that consumes `ztranscribe` and `zdots` and syncs published artifacts to [just3ws.github.io](https://github.com/just3ws/just3ws.github.io) and `@just3ws-mike`.
 
 ## Featured project
 
@@ -57,6 +58,7 @@ The archive distinguishes source-backed material from AI-assisted synthesis and 
 
 - [Résumé](https://www.just3ws.com/resume/)
 - [Support & project map](https://www.just3ws.com/support/)
+- [GitHub Sponsors](https://github.com/sponsors/just3ws)
 - [Patreon & Hallway Track chat](https://www.patreon.com/c/just3ws)
 - [GitHub Sponsors](https://github.com/sponsors/just3ws)
 - [GitHub projects](https://github.com/just3ws?tab=repositories)
