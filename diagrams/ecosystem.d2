@@ -62,6 +62,12 @@ public_work: "Public Proof Terrains & Tooling" {
     link: "https://github.com/just3ws/ztranscribe"
     tooltip: "Standalone local speech-to-text and speaker diarization CLI"
   }
+  media_pipeline: "media-pipeline\nRails 8 Intake, Review Cockpit,\nYouTube Publisher & OTel" {
+    style.fill: "#ffffff"
+    style.stroke: "#2775a6"
+    link: "https://github.com/just3ws/media-pipeline"
+    tooltip: "Local-first media intake, review cockpit, and YouTube publishing engine"
+  }
   archive: "just3ws.com & UGtastic Archive\nOral History Interviews, Transcripts,\nCase Studies & Datalake" {
     style.fill: "#ffffff"
     style.stroke: "#2775a6"
@@ -73,5 +79,9 @@ public_work: "Public Proof Terrains & Tooling" {
 method.pv -> platform.zdots: "Instrumented On"
 platform.zdots -> public_work.phalanx: "Docs-as-Code + OTel"
 platform.zdots -> public_work.ztranscribe: "whisper-ctl / ai-query"
+platform.zdots -> public_work.media_pipeline: "Services & OTel"
+public_work.media_pipeline -> public_work.ztranscribe: "ztranscribe.v1"
+public_work.media_pipeline -> public_work.archive: "Transcripts & Video Sync"
+public_work.media_pipeline -> public_work.phalanx: "Walkthroughs"
 platform.zdots -> public_work.archive: "Archive & Publishing"
 public_work.ztranscribe -> public_work.archive: "Transcripts"
