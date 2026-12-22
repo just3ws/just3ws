@@ -8,7 +8,7 @@
 
 - **Modernization:** Find safe seams in legacy systems, instrument current behavior, and make change safer through migrations, contracts, and reversible steps.
 - **Observability:** Use OpenTelemetry, Jaeger v2 tracing, service-level objectives, and build-time system maps to connect technical behavior to business outcomes.
-- **Panoramic View & Panoramic View Labs:** Map workflows from entry to outcome across three accounts (what teams intend, what code encodes, and what runtime proves), consolidated under the open, concepts-first [`panoramicviewlabs`](https://github.com/panoramicviewlabs) specification and thin adapters ([`panoramicviewlabs.github.io`](https://panoramicviewlabs.github.io/)).
+- **Panoramic View & Panoramic View Labs (`PVL` / "Pavel"):** Map workflows from entry to outcome across three accounts (what teams intend, what code encodes, and what runtime proves), consolidated under [`panoramicviewlabs`](https://github.com/panoramicviewlabs) ([`panoramicviewlabs.github.io`](https://panoramicviewlabs.github.io/)) alongside the **Pavel** specialist agent running on `zdots`—pairing non-deterministic AI exploration with deterministic verification seams (first presented at SCMC with [Phalanx Duel: Make the Rules Legible](https://www.just3ws.com/2026/10/20/phalanx-duel-make-the-rules-legible-scmc-presentation-and-game-architecture.html)).
 - **Bounded AI:** Use local or controlled AI tools for search, transcription, and analysis. Keep provenance, automated checks, and human judgment in the loop.
 
 ## Panoramic View Labs (Concepts First, Native OTel Second)
