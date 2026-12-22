@@ -8,8 +8,14 @@
 
 - **Modernization:** Find safe seams in legacy systems, instrument current behavior, and make change safer through migrations, contracts, and reversible steps.
 - **Observability:** Use OpenTelemetry, Jaeger v2 tracing, service-level objectives, and build-time system maps to connect technical behavior to business outcomes.
-- **Panoramic View:** Map workflows from entry to outcome, correlate checkpoints, and compare runs so delays, retries, and exit paths are visible.
+- **Panoramic View & Panoramic View Labs:** Map workflows from entry to outcome across three accounts (what teams intend, what code encodes, and what runtime proves), consolidated under the open, concepts-first [`panoramicviewlabs`](https://github.com/panoramicviewlabs) specification and thin adapters ([`panoramicviewlabs.github.io`](https://panoramicviewlabs.github.io/)).
 - **Bounded AI:** Use local or controlled AI tools for search, transcription, and analysis. Keep provenance, automated checks, and human judgment in the loop.
+
+## Panoramic View Labs (Concepts First, Native OTel Second)
+
+- **[`panoramicviewlabs/spec`](https://github.com/panoramicviewlabs/spec):** OpenTelemetry-inspired `panoramic.*` semantic conventions, Draft 2020-12 JSON Schemas, `Gates and Waits` model, container-free polyglot showcase (`make showcase`), and the [4-Stage Proof & Teaching Lab](https://github.com/panoramicviewlabs/spec/tree/main/examples/proof-lab) (`make proof-lab`).
+- **Thin Idiomatic Adapters:** [`panoramic-go`](https://github.com/panoramicviewlabs/panoramic-go) (`panoramic` CLI, `otel-project`, Z3/D2 verification), [`panoramic-ts`](https://github.com/panoramicviewlabs/panoramic-ts) (`@panoramicviewlabs/core/ui`), [`panoramic-rb`](https://github.com/panoramicviewlabs/panoramic-rb), [`panoramic-py`](https://github.com/panoramicviewlabs/panoramic-py), and [`panoramic-pg`](https://github.com/panoramicviewlabs/panoramic-pg).
+- **Portal & Live Viewer:** [panoramicviewlabs.github.io](https://panoramicviewlabs.github.io/) and [Live Portable Evidence Viewer](https://panoramicviewlabs.github.io/viewer/).
 
 ## Open-source platform & tooling
 
@@ -51,6 +57,8 @@ I maintain a public archive of technical conversations, community history, and e
 - [Video and transcript archive](https://www.just3ws.com/interviews/)
 - [Architecture case studies](https://www.just3ws.com/case-studies/)
 - [Panoramic View](https://www.just3ws.com/panoramic-view/)
+- [Causal Chain: From 2009 Logs & AOP to OTel WG & Proof Lab](https://www.just3ws.com/2026/12/22/from-runtime-logs-and-aop-to-panoramic-view-labs.html)
+- [Panoramic View Labs (Open Spec, Adapters & Live Viewer)](https://panoramicviewlabs.github.io/)
 
 The archive distinguishes source-backed material from AI-assisted synthesis and identifies evidence and uncertainty. Synthetic workflow control runs are not presented as operational performance.
 
@@ -60,7 +68,6 @@ The archive distinguishes source-backed material from AI-assisted synthesis and 
 - [Support & project map](https://www.just3ws.com/support/)
 - [GitHub Sponsors](https://github.com/sponsors/just3ws)
 - [Patreon & Hallway Track chat](https://www.patreon.com/c/just3ws)
-- [GitHub Sponsors](https://github.com/sponsors/just3ws)
 - [GitHub projects](https://github.com/just3ws?tab=repositories)
 - [YouTube (`@just3ws-mike`)](https://www.youtube.com/@just3ws-mike)
 - [LinkedIn](https://www.linkedin.com/in/just3ws/)

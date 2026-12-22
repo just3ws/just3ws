@@ -7,15 +7,24 @@ title: "Mike Hall (just3ws) · Panoramic View Labs & Open-Source Ecosystem" {
   style.bold: true
 }
 
-method: "The Technique" {
+method: "Panoramic View & Open Spec" {
   style.fill: "#f7efe1"
   style.stroke: "#b45309"
   style.border-radius: 8
-  pv: "Panoramic View\n4D System Cartography\nCheckpoints, Journeys & Proofs" {
+  pv: "Panoramic View (Method)\n4D System Cartography\nCheckpoints, Journeys & Proofs" {
     style.fill: "#fffdf8"
     style.stroke: "#b45309"
+    link: "https://www.just3ws.com/panoramic-view/"
     tooltip: "Workflow cartography connecting code, runtime traces, topology, and formal proofs"
   }
+  pvl: "Panoramic View Labs (Org)\n• spec (semconv + schemas + proof-lab)\n• Go, TS, Py, Rb, PG thin adapters\n• panoramic otel-project & live viewer" {
+    style.fill: "#fffdf8"
+    style.stroke: "#b45309"
+    style.bold: true
+    link: "https://panoramicviewlabs.github.io/"
+    tooltip: "Concepts-first open specification and multi-language adapters"
+  }
+  pv -> pvl: "Formalized In"
 }
 
 platform: "Core Local Platform (Panoramic View Labs)" {
@@ -77,6 +86,10 @@ public_work: "Public Proof Terrains & Tooling" {
 }
 
 method.pv -> platform.zdots: "Instrumented On"
+method.pvl -> platform.zdots: "panoramic CLI + PG"
+method.pvl -> public_work.phalanx: "@panoramicviewlabs/core + Go"
+method.pvl -> public_work.media_pipeline: "panoramic_view gem"
+method.pvl -> public_work.ztranscribe: "panoramic_view + OTLP"
 platform.zdots -> public_work.phalanx: "Docs-as-Code + OTel"
 platform.zdots -> public_work.ztranscribe: "whisper-ctl / ai-query"
 platform.zdots -> public_work.media_pipeline: "Services & OTel"
